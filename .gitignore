@@ -1,0 +1,14 @@
+# Generated video artifacts (regenerate with robo/video scripts)
+*.mp4
+*.wav
+robo/video/out/
+
+# Third-party fonts — regenerate with: python3 robo/video/fetch_fonts.py
+robo/video/fonts/
+
+# Python
+__pycache__/
+*.pyc
+
+# Editor / OS
+.DS_Store
